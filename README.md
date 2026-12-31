@@ -1,2 +1,3 @@
 # projects
-test
+
+Simple static webpage
