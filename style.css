@@ -6,8 +6,8 @@
     --bg-main: #FFF8F8;
     --bg-repo: #0f0f1a;
     --bg-user: #0a0a0f;
-    --bg-white:#ffffff;
-    --bg-button:#1D9FE8;
+    --bg-white:#c5c0c0;
+    --bg-button:#052b77;
     --text-button:#EBF8FF;
     --text-title:#FFFAFB;
 }
@@ -149,7 +149,7 @@ input {
 }
 
 .project-container{
-    background: linear-gradient(90deg, #F2709C 0%, #FF9472 100%);
+    background: linear-gradient(135deg, #152331 0%, #000000 100%);
     width: 100%;
     display: flex;
     justify-content: center;
