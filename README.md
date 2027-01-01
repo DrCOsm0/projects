@@ -1,3 +1,3 @@
 # projects
 
-Simple static webpage
+simple static webpage
